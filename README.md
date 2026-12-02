@@ -7,6 +7,11 @@
 Примеры используют Git и GitHub CLI (`gh`). Основная ветка называется `main`;
 если в проекте другое имя, его нужно подставить в команды.
 
+## Памятки
+
+- [Самостоятельная работа с веткой и pull request](docs/solo-workflow.md) —
+  от проверки рабочей папки до обновления локальной основной ветки.
+
 ## Официальные справочники
 
 - [Pull requests на GitHub](https://docs.github.com/en/pull-requests/reference/pull-requests)
